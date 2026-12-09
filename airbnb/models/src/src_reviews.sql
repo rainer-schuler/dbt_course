@@ -1,10 +1,10 @@
 with raw_reviews as (
     select *
-    from airbnb.raw.raw_reviews
+    from {{ source('airbnb', 'reviews') }}
 )
 
 select
-    listing_id as review_id,
+    listing_id,
     date as review_date,
     reviewer_name,
     comments as review_text,
