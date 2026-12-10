@@ -2,7 +2,7 @@
   config(
     materialized='incremental', 
     incremental_strategy='merge',
-    unique_key='review_id',
+    unique_key='listing_id',
     on_schema_change='fail') 
 }}
 with src_reviews as (
